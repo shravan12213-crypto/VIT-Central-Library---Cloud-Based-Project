@@ -21,3 +21,10 @@ firestore-debug.log*
 .firebase/
 .firebaserc.local
 
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
